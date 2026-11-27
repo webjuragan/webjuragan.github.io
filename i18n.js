@@ -29,13 +29,11 @@
     "← Kembali ke Web Juragan": "← Back to Web Juragan",
     "Chat WhatsApp": "Chat on WhatsApp",
     "Mau website untuk usahamu?": "Want a website for your business?",
-    "Chat dulu aja, kita bahas bareng.": "Just chat with us first and we'll talk it through.",
+    "Ceritakan kebutuhan website bisnis Anda, kami siap membantu.": "Tell us what your business website needs, and we're ready to help.",
 
     /* index – hero */
-    "“Kami percaya bahwa setiap pelaku usaha kecil berhak untuk tampil profesional dan bersaing di era digital tanpa harus terbebani biaya mahal. Karena itulah Web Juragan hadir membantu menyederhanakan proses digitalisasi bisnis Anda melalui website profesional yang praktis”":
-      "“We believe every small business deserves to look professional and compete in the digital era without being weighed down by high costs. That's why Web Juragan is here to simplify your business digital journey with a practical, professional website”",
-    "Jasa bikin website untuk usaha anda. Rapi, enak dibuka di HP, dan pesanan masuk lewat WhatsApp.":
-      "Website design service for your business. Clean, great on mobile, and orders come in through WhatsApp.",
+    "Hadirkan website profesional untuk bisnis Anda. Tampilkan produk atau layanan Anda dengan lebih menarik, serta mudahkan pelanggan menghubungi Anda melalui WhatsApp. Dengan desain yang modern, responsif, dan mudah digunakan.":
+      "Get a professional website for your business. Showcase your products or services more attractively, and make it easy for customers to reach you via WhatsApp. With a modern, responsive, and easy-to-use design.",
     "Lihat contoh": "See examples",
     "Daftar isi": "Contents",
     "Contoh website": "Website examples",
@@ -104,7 +102,7 @@
     "Desain Profesional": "Professional Design",
     "Pengerjaan Cepat": "Fast Turnaround",
     "Dukungan Support": "Dedicated Support",
-    "Harga Terjangkau": "Affordable Pricing",
+    "Kualitas Terbaik": "Best Quality",
 
     /* nama toko contoh */
     "Apotek Sehat Sentosa": "Healthy Haven Pharmacy",
@@ -151,6 +149,7 @@
 
   /* elemen dengan HTML campur (ditandai data-i18n-html="kunci") */
   var EN_HTML = {
+    intro: '“We believe every business owner deserves to look professional and compete in the digital era without being weighed down by high costs. That\'s why Web Juragan is here to simplify your business digital journey with a practical, professional website”',
     h1: 'Build a Website <br class="brhp">for Your <em>Business</em>'
   };
 
