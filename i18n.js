@@ -49,7 +49,7 @@
     "Cari": "Search", "Cari jenis usaha, mis. kafe": "Search a business type, e.g. café", "Cari contoh website": "Search website examples", "Contoh tidak ditemukan. Coba kata lain.": "No examples found. Try another word.",
     "Lihat contoh →": "See example →",
     "Lihat contoh website lainnya →": "See more website examples →",
-    "Kafe": "Café", "Toko kue": "Bakery", "Bengkel": "Motorcycle repair",
+    "Kafe": "Café", "Toko kue": "Bakery", "Bengkel mobil": "Car repair",
     "Toko bunga": "Flower shop", "Restaurant": "Restaurant", "Studio foto": "Photo studio",
     "Gym dan yoga": "Gym & yoga", "Kos-kosan": "Boarding house", "Katering": "Catering",
     "Fotografer wedding": "Wedding photographer", "Servis AC": "AC service",
