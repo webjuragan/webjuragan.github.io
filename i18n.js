@@ -46,6 +46,7 @@
     "Ketuk salah satu untuk melihat hasilnya. Semua bisa disesuaikan dengan usahamu.":
       "Tap any one to see the result. Everything can be tailored to your business.",
     "Semua contoh website": "All website examples",
+    "Cari": "Search", "Cari jenis usaha, mis. kafe": "Search a business type, e.g. café", "Cari contoh website": "Search website examples", "Contoh tidak ditemukan. Coba kata lain.": "No examples found. Try another word.",
     "Lihat contoh →": "See example →",
     "Lihat contoh website lainnya →": "See more website examples →",
     "Kafe": "Café", "Toko kue": "Bakery", "Bengkel": "Motorcycle repair",
@@ -153,7 +154,7 @@
     h1: 'Build a Website <br class="brhp">for Your <em>Business</em>'
   };
 
-  var ATTRS = ["aria-label", "alt", "title"];
+  var ATTRS = ["aria-label", "alt", "title", "placeholder"];
   var textNodes = [], attrItems = [], htmlItems = [], waItems = [], demoLinks = [];
   var MAIN = { index: 1, fitur: 1, harga: 1, cara: 1, hubungi: 1, contoh: 1 };
   var ALT = document.documentElement.getAttribute("data-alt"); /* halaman contoh punya pasangan ID/EN */
