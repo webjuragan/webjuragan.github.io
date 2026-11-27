@@ -184,7 +184,7 @@
       if (el.tagName === "A") {
         var h = el.getAttribute("href") || "";
         var dm = /^([a-z0-9-]+)\.html$/.exec(h);
-        if (dm && !MAIN[dm[1]]) demoLinks.push({ el: el, id: h, en: dm[1] + ".en.html" });
+        if (dm && !MAIN[dm[1]]) demoLinks.push({ el: el, id: h, en: "en.html?p=" + dm[1] });
         var m = /^(https:\/\/wa\.me\/\d+\?text=)([^&#]*)(.*)$/.exec(h);
         if (m) {
           var dec; try { dec = decodeURIComponent(m[2]); } catch (e) { dec = null; }

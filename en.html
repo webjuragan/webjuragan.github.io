@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Web Juragan</title></head>
+<body><script>
+(function(){
+var p=(new URLSearchParams(location.search).get("p")||"").replace(/[^a-z0-9-]/g,"");
+fetch("en-pages.json").then(function(r){return r.json()}).then(function(d){
+  if(!d[p]){location.replace("contoh.html");return;}
+  document.open();document.write(d[p]);document.close();
+}).catch(function(){location.replace(p?p+".html":"contoh.html");});
+})();
+</script></body></html>
