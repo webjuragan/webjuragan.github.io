@@ -63,6 +63,15 @@ summary{font-weight:700;cursor:pointer}details p{margin-top:8px;color:var(--mute
 footer{background:var(--board);color:var(--boardtext);padding:30px 0 90px;text-align:center}
 footer a{margin:0 8px}
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:5}
+/*mewah-v21*/
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--board);padding:56px 0 60px}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(thumb-katering.webp) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.10) 0%,rgba(0,0,0,.45) 100%),var(--board);opacity:.78}
+.hero h1,.hero h3{text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.hero .tag{opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.board{background:rgba(8,8,10,.34);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.26);border-color:color-mix(in srgb,var(--ac,var(--gold)) 60%,transparent);border-radius:18px;box-shadow:0 10px 36px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18)}
+.hero .btn-ghost{background:rgba(0,0,0,.18);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.fab{border:2px solid #fff!important;box-shadow:0 6px 22px rgba(0,0,0,.4)!important}
 </style>
 </head>
 <body>
