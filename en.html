@@ -5,7 +5,11 @@
 var p=(new URLSearchParams(location.search).get("p")||"").replace(/[^a-z0-9-]/g,"");
 fetch("en-pages.json").then(function(r){return r.json()}).then(function(d){
   if(!d[p]){location.replace("contoh.html");return;}
-  document.open();document.write(d[p]);document.close();
+  var html=d[p];
+  fetch(p+".html").then(function(r){return r.text()}).then(function(t){
+    var m={};new DOMParser().parseFromString(t,"text/html").querySelectorAll("img[data-f]").forEach(function(i){m[i.getAttribute("data-f")]=i.getAttribute("src")});
+    html=html.replace(/(src=\\?")([^"\\]+\.webp)(\\?")/g,function(a,b,n,c){return m[n]?b+m[n]+c:a});
+  }).catch(function(){}).then(function(){document.open();document.write(html);document.close();});
 }).catch(function(){location.replace(p?p+".html":"contoh.html");});
 })();
 </script></body></html>
