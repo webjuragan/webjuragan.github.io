@@ -36,7 +36,7 @@ section{padding:44px 0}
 .board b{color:var(--ac)}
 @media(min-width:760px){.hero .wrap{grid-template-columns:1.2fr 1fr;align-items:center}}
 .info{display:grid;gap:12px;background:var(--ac);color:var(--acink);padding:14px 20px;font-weight:500;text-align:center}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.grid{display:grid;gap:18px;grid-template-columns:1fr;max-width:640px;margin-inline:auto}
 .item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .ph{aspect-ratio:4/3;display:grid;place-items:center;font-size:44px;background:linear-gradient(135deg,var(--line),var(--ac));color:#222}
 .item .t{padding:12px 14px 14px}.item h3{font-size:18px}
@@ -73,7 +73,7 @@ footer a{margin:0 8px}
 .hero .btn-ghost{background:rgba(0,0,0,.18);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .fab{border:2px solid #fff!important;box-shadow:0 6px 22px rgba(0,0,0,.4)!important}
 /*foto-portofolio*/
-.ph{padding:0;overflow:hidden;position:relative;aspect-ratio:3/4}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.ph{padding:0;overflow:hidden;display:block;aspect-ratio:auto}.ph img{display:block;width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -84,7 +84,7 @@ footer a{margin:0 8px}
  <div class="board" aria-label="Layanan saya"><h3>Layanan saya</h3><ul><li><span>Brand Logo Design</span><i class="dots"></i><b>Rp1.500.000</b></li><li><span>Instagram Feed Design</span><i class="dots"></i><b>Rp900.000</b></li><li><span>Packaging Design</span><i class="dots"></i><b>Rp1.500.000</b></li><li><span>Poster dan Banner</span><i class="dots"></i><b>Rp300.000</b></li></ul></div>
 </div></header>
 <div class="info"><span>Respon chat, Senin–Sabtu 09.00–18.00</span><span>Jl. Contoh No. 12, Bandung</span></div>
-<section><div class="wrap"><h2>Layanan desain</h2><p class="sub">Pilih sesuai kebutuhan usaha Anda.</p><div class="grid"><article class="item"><div class="ph" role="img" aria-label="Brand Logo Design" style="background:url(portofolio-sprite.webp) 0 66.6667%/100% 400% no-repeat"></div><div class="t"><span class="badge">Favorit</span><h3>Brand Logo Design</h3><p class="price">Rp1.500.000</p></div></article><article class="item"><div class="ph" role="img" aria-label="Instagram Feed Design" style="background:url(portofolio-sprite.webp) 0 0%/100% 400% no-repeat"></div><div class="t"><span class="badge">Favorit</span><h3>Instagram Feed Design</h3><p class="price">Rp900.000</p></div></article><article class="item"><div class="ph" role="img" aria-label="Packaging Design" style="background:url(portofolio-sprite.webp) 0 33.3333%/100% 400% no-repeat"></div><div class="t"><h3>Packaging Design</h3><p class="price">Rp1.500.000</p></div></article><article class="item"><div class="ph" role="img" aria-label="Poster dan Banner" style="background:url(portofolio-sprite.webp) 0 100%/100% 400% no-repeat"></div><div class="t"><h3>Poster dan Banner</h3><p class="price">Rp300.000</p></div></article></div></div></section>
+<section><div class="wrap"><h2>Layanan desain</h2><p class="sub">Pilih sesuai kebutuhan usaha Anda.</p><div class="grid"><article class="item"><div class="ph"><div role="img" aria-label="Brand Logo Design" style="display:block;width:100%;aspect-ratio:1086/1448;background:url(web-pribadi-sprite.webp) 0 0.0000%/100% auto no-repeat"></div></div><div class="t"><span class="badge">Favorit</span><h3>Brand Logo Design</h3><p class="price">Rp1.500.000</p></div></article><article class="item"><div class="ph"><div role="img" aria-label="Instagram Feed Design" style="display:block;width:100%;aspect-ratio:1086/1448;background:url(web-pribadi-sprite.webp) 0 33.3333%/100% auto no-repeat"></div></div><div class="t"><span class="badge">Favorit</span><h3>Instagram Feed Design</h3><p class="price">Rp900.000</p></div></article><article class="item"><div class="ph"><div role="img" aria-label="Packaging Design" style="display:block;width:100%;aspect-ratio:1086/1448;background:url(web-pribadi-sprite.webp) 0 66.6667%/100% auto no-repeat"></div></div><div class="t"><h3>Packaging Design</h3><p class="price">Rp1.500.000</p></div></article><article class="item"><div class="ph"><div role="img" aria-label="Poster dan Banner" style="display:block;width:100%;aspect-ratio:1086/1448;background:url(web-pribadi-sprite.webp) 0 100.0000%/100% auto no-repeat"></div></div><div class="t"><h3>Poster dan Banner</h3><p class="price">Rp300.000</p></div></article></div></div></section>
 <section id="harga" style="background:var(--card)"><div class="wrap"><h2>Daftar harga</h2><p class="sub">Harga per proyek.</p>
  <div class="tabs" role="tablist" id="tabs"></div><ul class="menu" id="list" role="tabpanel"></ul></div></section>
 <section><div class="wrap"><h2>Kenapa pilih kami</h2><p class="sub">Kerja santai, hasil rapi.</p><div class="fas"><span>Revisi 2 kali</span><span>File lengkap</span><span>Pengerjaan cepat</span><span>Komunikasi mudah</span><span>Bisa konsultasi dulu</span></div></div></section>
